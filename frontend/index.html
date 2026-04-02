@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Log Viewer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <h1>Log Viewer</h1>
+        <p class="muted">读取项目根目录下 <code>logs/</code> 中的模拟日志</p>
+      </header>
+      <div class="toolbar">
+        <label class="file-label" for="log-file">日志文件</label>
+        <select id="log-file" aria-label="选择日志文件">
+          <option value="">加载中…</option>
+        </select>
+        <span id="file-meta" class="muted file-meta" hidden></span>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+      <section class="log-panel" aria-label="日志内容">
+        <pre id="log-body" class="log-body">选择上方文件以查看内容。</pre>
+      </section>
+    </div>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
